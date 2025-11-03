@@ -1,0 +1,133 @@
+/* Estilos generales */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* QUITAMOS EL COLOR SÓLIDO Y AGREGAMOS LA IMAGEN DE FONDO */
+    background-image: url('fondo-matriz.jpg'); /* ¡CAMBIA ESTO POR EL NOMBRE DE TU ARCHIVO! */
+    background-size: cover; /* Asegura que la imagen cubra toda la pantalla */
+    background-attachment: fixed; /* Mantiene la imagen fija si el usuario hace scroll */
+    background-color: #000000; /* Color de respaldo en caso de que la imagen no cargue */
+    
+    color: #ffffff; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 20px 0; 
+    font-size: 14px; 
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    text-align: center; 
+    padding: 15px; 
+    box-sizing: border-box;
+    /* Asegura que el contenido esté por encima del fondo */
+    position: relative; 
+    z-index: 10; 
+}
+
+/* Logo principal (circular) */
+.logo-wrapper {
+    width: 65%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    border-radius: 50%; 
+    margin: 0 auto 15px auto; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.main-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 50%; 
+    display: block; 
+}
+
+/* Título de RECIBE INFORMACIÓN */
+.circular-title {
+    font-size: 1.1em; 
+    font-weight: 900;
+    color: #ffffff;
+    /* IMPORTANTE: Mantenemos un fondo sólido oscuro para que el texto sea legible sobre la imagen de matriz */
+    background-color: rgba(51, 51, 51, 0.9); /* Ligeramente transparente para ver la matriz */
+    border: 2px solid #4CAF50; 
+    border-radius: 50px; 
+    padding: 8px 15px; 
+    margin: 0 auto 20px auto; 
+    max-width: 95%; 
+    display: inline-block; 
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    line-height: 1.2; 
+    text-align: center; 
+}
+
+/* Grupo de botones sociales */
+.buttons-group {
+    display: flex;
+    justify-content: center; 
+    width: 100%;
+    margin-top: 20px; 
+    margin-bottom: 20px; 
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px; 
+    border-radius: 50px; 
+    text-decoration: none;
+    font-size: 1.2em; 
+    font-weight: 900; 
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    color: white; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    letter-spacing: 0.05em; 
+    width: 90%; 
+    max-width: 350px;
+    /* Aseguramos el z-index para que el botón esté por encima */
+    position: relative;
+    z-index: 11;
+}
+
+.social-btn i {
+    margin-right: 8px; 
+    font-size: 1em; 
+}
+
+.whatsapp-btn {
+    background-color: #25D366; 
+}
+.whatsapp-btn:hover {
+    background-color: #1DA851;
+    transform: translateY(-2px);
+}
+
+/* Lista de características */
+.features-list {
+    /* IMPORTANTE: Mantenemos un fondo sólido oscuro para que el texto sea legible sobre la imagen de matriz */
+    background-color: rgba(51, 51, 51, 0.9); /* Ligeramente transparente para ver la matriz */
+    border: 2px solid #4CAF50; 
+    border-radius: 15px;
+    padding: 12px 20px; 
+    margin: 0 auto; 
+    max-width: 300px;
+    text-align: left; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    /* Aseguramos el z-index para que la caja esté por encima */
+    position: relative;
+    z-index: 11;
+}
+
+.features-list p {
+    font-size: 1em; 
+    font-weight: 700;
+    margin: 6px 0; 
+    color: #ffffff;
+    line-height: 1.3; 
+}
